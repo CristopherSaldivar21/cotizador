@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Principal - Cotizaciones | BAK'TUN</title>
+  <link rel="icon" href="../IMAGENES/LOGO BAK´TUN.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sistema de cotizaciones BAK'TUN - Gestiona cotizaciones, clientes y materiales">
+  
+  <!-- Fuentes de Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/IMAGENES/LOGO BAK´TUN.png" />
+  <!-- CSS Universal -->
+  <link rel="stylesheet" href="../ESTILOS/CSS_COTIZACION.CSS">
+</head>
+<body>
+  <div class="container">
+    <!-- Header con logo y título -->
+    <header class="header">
+      <div class="logo-container">
+        <img src="../IMAGENES/LOGO BAK´TUN.png" alt="Logo BAK'TUN" class="logo">
+        <div class="logo-glow"></div>
+      </div>
+      <h1 class="main-title">Panel de Cotizaciones</h1>
+      <p class="subtitle">Sistema integral de gestión comercial</p>
+      <div class="back-button-container">
+                <a href="/index.html" class="back-btn">← Regresar al Panel</a>
+      </div>
+    </header>
+
+    <!-- Grid de tarjetas principales -->
+    <main class="cards-container">
+      <div class="cards">
+        <a href="paquete_armado.php" class="card" tabindex="0" role="button" aria-label="Crear nueva cotización">
+          <div class="card-header">
+            <span class="card-icon" aria-hidden="true">📝</span>
+            <div class="card-badge new">Nuevo</div>
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">Nueva Cotización</h2>
+            <p class="card-desc">Crear una nueva cotización personalizada para tu cliente con precios actualizados.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+                <a href="paquete_armado_iva.php" class="card" tabindex="0" role="button" aria-label="Crear nueva cotización">
+          <div class="card-header">
+            <span class="card-icon" aria-hidden="true">📝</span>
+            <div class="card-badge new">Nuevo</div>
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">Cotización + IVA</h2>
+            <p class="card-desc">Crear una nueva cotización + IVA</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="ordenes.php" class="card" tabindex="0" role="button" aria-label="Administrar clientes">
+          <div class="card-header">
+            <span class="card-icon" aria-hidden="true">👤</span>
+            <div class="card-badge clients">Base</div>
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">Clientes</h2>
+            <p class="card-desc">Consulta y administra la información completa de tu base de clientes.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="catalogos_material_marca.php" class="card" tabindex="0" role="button" aria-label="Gestionar materiales y accesorios">
+          <div class="card-header">
+            <span class="card-icon" aria-hidden="true">🛠️</span>
+            <div class="card-badge materials">Inventario</div>
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">TIPOS DE MATERIALES Y MARCAS</h2>
+            <p class="card-desc">Gestiona tipo de materiales y ,marcas usadas en instalaciones.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="material_de_instalacion.php" class="card" tabindex="0" role="button" aria-label="Gestionar materiales y accesorios">
+          <div class="card-header">
+            <span class="card-icon" aria-hidden="true">🔩</span>
+            <div class="card-badge materials">Inventario</div>
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">MATERIALES DE INSTALACIÓN</h2>
+            <p class="card-desc">Gestiona materiales, accesorios y componentes usados en instalaciones.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="catalogo_accesorios_camaras.php" class="card" tabindex="0" role="button" aria-label="Gestionar materiales y accesorios">
+          <div class="card-header">
+            <span class="card-icon" aria-hidden="true">📷🛠️</span>
+            <div class="card-badge materials">Inventario</div>
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">CAMARAS Y ACCESORIOS</h2>
+            <p class="card-desc">Gestiona materiales, accesorios y componentes usados en instalaciones.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+        <a href="paquetes.php" class="card" tabindex="0" role="button" aria-label="Gestionar materiales y accesorios">
+          <div class="card-header">
+            <span class="card-icon" aria-hidden="true">📷</span>
+            <div class="card-badge materials">Inventario</div>
+          </div>
+          <div class="card-content">
+            <h2 class="card-title">ARMAR PAQUETES</h2>
+            <p class="card-desc">GESTIONA DE PAQUETES DE CÁMARAS Y CONFIGURACIÓN PRERAMADA.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-arrow">→</span>
+          </div>
+        </a>
+
+
+        
+      </div>
+    </main>
+
+    <!-- Footer informativo -->
+    <footer class="footer">
+      <p>&copy; 2025 BAK'TUN - Sistema de Cotizaciones</p>
+    </footer>
+  </div>
+
+  <!-- Efectos de partículas de fondo -->
+  <div class="bg-particles"></div>
+  
+  <script src="../FUNCIONALIDAD/PANEL.JS"></script>
+</body>
+</html>
+
+
+
